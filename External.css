@@ -1,0 +1,173 @@
+body {
+    background-color: royalblue;
+    margin: 0;
+    padding: 40px;
+}
+
+.main-card {
+    background-color: white;
+    width: 950px;
+    margin: auto;
+    padding: 25px 40px;
+    border-radius: 10px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 35px;
+}
+
+.logo {
+    font-size: 26px;
+    color: slategray;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.search-bar {
+    width: 300px;
+    height: 36px;
+    padding-left: 15px;
+    background-color: whitesmoke;
+    border: 1px solid lightgray;
+    border-radius: 6px;
+    font-size: 13px;
+    color: dimgray;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 13px;
+    color: black;
+}
+
+.user-text {
+    font-weight: bold;
+}
+
+.product-section {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding-bottom: 20px;
+}
+
+
+.image-box {
+    width: 420px;
+    height: 380px;
+    border: 1px solid lightgray;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+}
+
+.product-img {
+    width: 350px;
+    height: 300px;
+    object-fit: contain;
+    margin-top: 15px;
+}
+
+.dots {
+    margin-top: 20px;
+}
+
+.dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: lightgray;
+    border-radius: 50%;
+    margin: 0 3px;
+}
+
+.active-dot {
+    width: 22px;
+    background-color: royalblue;
+    border-radius: 4px;
+}
+
+
+
+.details-box {
+    width: 420px;
+}
+
+.product-title {
+    font-size: 26px;
+    color: midnightblue;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.product-desc {
+    font-size: 15px;
+    color: gray;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.rating-row {
+    margin-bottom: 20px;
+}
+
+.rating-badge {
+    background-color: royalblue;
+    color: white;
+    font-size: 13px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    margin-right: 8px;
+}
+
+.review-count {
+    font-size: 14px;
+    color: gray;
+}
+
+.discount {
+    font-size: 15px;
+    color: royalblue;
+    margin-bottom: 5px;
+}
+
+.price-row {
+    margin-bottom: 25px;
+}
+
+.new-price {
+    font-size: 28px;
+    font-weight: bold;
+    color: midnightblue;
+    margin-right: 12px;
+}
+
+.old-price {
+    font-size: 18px;
+    color: gray;
+    text-decoration: line-through;
+}
+
+
+
+.button-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.buy-btn {
+    background-color: royalblue;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 24px;
+    font-size: 14px;
+    cursor: pointer;
+}
